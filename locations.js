@@ -1,0 +1,1 @@
+export const LOCATIONS={Prishtina:[42.6629,21.1655],Prizren:[42.2153,20.7415],Peja:[42.6591,20.2883],Mitrovica:[42.8914,20.866],Ferizaj:[42.3702,21.1553],Gjakova:[42.3803,20.4308],Gjilan:[42.4635,21.4694],Vushtrri:[42.8231,20.9675],Podujeva:[42.9106,21.1931],Obiliq:[42.6869,21.0703],Suhareka:[42.3586,20.825],Rahovec:[42.3994,20.6547]};
